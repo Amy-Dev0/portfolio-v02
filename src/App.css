@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Krub:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap");
+@theme {
+  --color-page: #000;
+  --color-secondary: #ff6b8b;
+  --color-main-text: #fffdf3;
+  --color-secondary-text: #cbd5e1;
+  --color-border-outline: #1e3a5f;
+  --color-secondary-color: #0f172a;
+  --font-heading: "Inter", sans-serif;
+  --font-body: "Krup", sans-serif;
+
+  --radius-abt: 40% 60% 65% 35% / 40% 35% 65% 60%;
+  --radius-card: 30%;
+
+  --text-heading: 36px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@layer components {
+  .form {
+    @apply border w-full rounded-xl text-sm p-2 border-slate-400 focus:outline-none focus:ring-1;
+  }
+}
