@@ -1,8 +1,8 @@
 import { FaExternalLinkAlt } from "react-icons/fa";
-import project1 from "/src/assets/projects/project01.png";
-import project2 from "/src/assets/projects/project02.png";
-import project3 from "/src/assets/projects/project03.png";
-import project4 from "/src/assets/projects/project04.png";
+import project1 from "../assets/projects/project01.png";
+import project2 from "../assets/projects/project02.png";
+import project3 from "../assets/projects/project03.png";
+import project4 from "../assets/projects/project04.png";
 const projects = [
   {
     id: 1,
