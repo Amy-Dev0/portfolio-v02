@@ -3,7 +3,7 @@ Personal Portfolio Website
 A responsive personal portfolio built to showcase my projects, technical skills, and background as a Software Developer.
 
 Technologies & Tools:
-- Languages: HTML5, CSS3, JavaScript (ES6+).
+- Languages: HTML5, CSS3, JavaScript 
 - Framework & Styling: React.js, Tailwind CSS.
 - Animations: GSAP, Framer Motion.
 - Icons: React Icons.
