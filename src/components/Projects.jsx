@@ -1,11 +1,14 @@
 import { FaExternalLinkAlt } from "react-icons/fa";
-
+import project1 from "/src/assets/projects/project01.png";
+import project2 from "/src/assets/projects/project02.png";
+import project3 from "/src/assets/projects/project03.png";
+import project4 from "/src/assets/projects/project04.png";
 const projects = [
   {
     id: 1,
     title: "DreamScripe",
     description: "interactive AI-powered platform for bilingual stories.",
-    image: "/src/assets/projects/project01.png",
+    image: project1,
     demoUrl:
       "https://github.com/Amy-Dev0/child-story-to-animation-video/blob/main/README.md",
     tags: ["Python", "Php", "Sql"],
@@ -14,7 +17,7 @@ const projects = [
     id: 2,
     title: "Leon",
     description: "A modern portfolio website with clean UI design. ",
-    image: "/src/assets/projects/project02.png",
+    image: project2,
     demoUrl: "https://amy-dev0.github.io/Leon/",
     tags: ["HTML", "CSS"],
   },
@@ -22,7 +25,7 @@ const projects = [
     id: 3,
     title: "Kaspar",
     description: "A minimalist website for creative minds.",
-    image: "/src/assets/projects/project03.png",
+    image: project3,
     demoUrl: "https://amy-dev0.github.io/Kaspar/",
     tags: ["HTML", "CSS"],
   },
@@ -30,7 +33,7 @@ const projects = [
     id: 4,
     title: "Artify Ai",
     description: "Turn your ideas into art with AI.",
-    image: "/src/assets/projects/project04.png",
+    image: project4,
     demoUrl: "https://artify-ai-bvw2.onrender.com/",
     tags: ["JavaScript", "Node.js", "Express.js"],
   },
